@@ -1,16 +1,35 @@
-# weather_app
+Weather App (Flutter) 🌦️
 
-A new Flutter project.
+A simple and interactive Weather Application built using Flutter that allows users to check current weather conditions for any city.
 
-## Getting Started
+The app fetches real-time weather data from a weather API and displays information such as temperature, weather condition, humidity, and wind speed in a clean and responsive interface.
 
-This project is a starting point for a Flutter application.
+🚀 Features
+Search weather by city name
 
-A few resources to get you started if this is your first Flutter project:
+Display current temperature and weather conditions
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Shows humidity, wind speed, and additional details
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Clean and responsive user interface
+
+Real-time weather data using API integration
+
+
+🛠️ Tech Stack
+Flutter – Cross-platform UI framework
+Dart – Programming language used by Flutter
+Weather API – Used to fetch real-time weather data
+
+💡 Learning Outcomes
+
+Through this project, I learned:
+
+Fetching data from APIs in Flutter
+
+Handling asynchronous operations using Dart
+
+
+Parsing JSON data
+
+Designing responsive UI using Flutter widgets
